@@ -1,0 +1,5 @@
+id,name,category,price,stock,manufacturer
+P001,iPhone 14,Електроніка,29999.99,25,Apple
+P002,Samsung Galaxy S23,Електроніка,24999.5,30,Samsung
+P008,Планшет iPad Air,Електроніка,22999.0,20,Apple
+P019,Фотоапарат Canon,Електроніка,28999.0,12,Canon

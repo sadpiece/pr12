@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+    <product id="P001">
+        <name>iPhone 14</name>
+        <category>Електроніка</category>
+        <price>29999.99</price>
+        <stock>25</stock>
+        <manufacturer>Apple</manufacturer>
+    </product>
+    <product id="P002">
+        <name>Samsung Galaxy S23</name>
+        <category>Електроніка</category>
+        <price>24999.50</price>
+        <stock>30</stock>
+        <manufacturer>Samsung</manufacturer>
+    </product>
+    <product id="P003">
+        <name>Футболка чорна</name>
+        <category>Одяг</category>
+        <price>450.00</price>
+        <stock>100</stock>
+        <manufacturer>Nike</manufacturer>
+    </product>
+    <product id="P004">
+        <name>Джинси</name>
+        <category>Одяг</category>
+        <price>1200.00</price>
+        <stock>50</stock>
+        <manufacturer>Levi's</manufacturer>
+    </product>
+    <product id="P005">
+        <name>Гаррі Поттер і філософський камінь</name>
+        <category>Книги</category>
+        <price>350.00</price>
+        <stock>75</stock>
+        <manufacturer>Роулінг</manufacturer>
+    </product>
+    <product id="P006">
+        <name>Ноутбук Dell</name>
+        <category>Електроніка</category>
+        <price>18999.00</price>
+        <stock>15</stock>
+        <manufacturer>Dell</manufacturer>
+    </product>
+    <product id="P007">
+        <name>Кросівки білі</name>
+        <category>Взуття</category>
+        <price>1500.00</price>
+        <stock>40</stock>
+        <manufacturer>Adidas</manufacturer>
+    </product>
+    <product id="P008">
+        <name>Планшет iPad Air</name>
+        <category>Електроніка</category>
+        <price>22999.00</price>
+        <stock>20</stock>
+        <manufacturer>Apple</manufacturer>
+    </product>
+    <product id="P009">
+        <name>Смарт-годинник Galaxy Watch</name>
+        <category>Електроніка</category>
+        <price>8999.00</price>
+        <stock>35</stock>
+        <manufacturer>Samsung</manufacturer>
+    </product>
+    <product id="P010">
+        <name>Светр з вовни</name>
+        <category>Одяг</category>
+        <price>850.00</price>
+        <stock>60</stock>
+        <manufacturer>Tommy Hilfiger</manufacturer>
+    </product>
+    <product id="P011">
+        <name>Шорти спортивні</name>
+        <category>Одяг</category>
+        <price>550.00</price>
+        <stock>80</stock>
+        <manufacturer>Puma</manufacturer>
+    </product>
+    <product id="P012">
+        <name>1984</name>
+        <category>Книги</category>
+        <price>280.00</price>
+        <stock>50</stock>
+        <manufacturer>Оруелл</manufacturer>
+    </product>
+    <product id="P013">
+        <name>Володар перснів: Хранителі Персня</name>
+        <category>Книги</category>
+        <price>420.00</price>
+        <stock>40</stock>
+        <manufacturer>Толкін</manufacturer>
+    </product>
+    <product id="P014">
+        <name>Кавоварка Delonghi</name>
+        <category>Електроніка</category>
+        <price>7499.00</price>
+        <stock>10</stock>
+        <manufacturer>Delonghi</manufacturer>
+    </product>
+    <product id="P015">
+        <name>Пральна машина LG</name>
+        <category>Електроніка</category>
+        <price>15999.00</price>
+        <stock>8</stock>
+        <manufacturer>LG</manufacturer>
+    </product>
+    <product id="P016">
+        <name>Туфлі шкіряні</name>
+        <category>Взуття</category>
+        <price>2100.00</price>
+        <stock>25</stock>
+        <manufacturer>ECCO</manufacturer>
+    </product>
+    <product id="P017">
+        <name>Кросівки для бігу</name>
+        <category>Взуття</category>
+        <price>1800.00</price>
+        <stock>35</stock>
+        <manufacturer>Nike</manufacturer>
+    </product>
+    <product id="P018">
+        <name>Гаррі Поттер і тайна кімната</name>
+        <category>Книги</category>
+        <price>370.00</price>
+        <stock>65</stock>
+        <manufacturer>Роулінг</manufacturer>
+    </product>
+    <product id="P019">
+        <name>Фотоапарат Canon</name>
+        <category>Електроніка</category>
+        <price>28999.00</price>
+        <stock>12</stock>
+        <manufacturer>Canon</manufacturer>
+    </product>
+    <product id="P020">
+        <name>Куртка зимова</name>
+        <category>Одяг</category>
+        <price>3200.00</price>
+        <stock>30</stock>
+        <manufacturer>The North Face</manufacturer>
+    </product>
+    <product id="P021">
+        <name>Навушники Sony</name>
+        <category>Електроніка</category>
+        <price>4599.00</price>
+        <stock>28</stock>
+        <manufacturer>Sony</manufacturer>
+    </product>
+    <product id="P022">
+        <name>Сорочка біла</name>
+        <category>Одяг</category>
+        <price>680.00</price>
+        <stock>55</stock>
+        <manufacturer>H&amp;M</manufacturer>
+    </product>
+    <product id="P023">
+        <name>Сандалі чоловічі</name>
+        <category>Взуття</category>
+        <price>890.00</price>
+        <stock>42</stock>
+        <manufacturer>Geox</manufacturer>
+    </product>
+    <product id="P024">
+        <name>Відьмак: Останнє бажання</name>
+        <category>Книги</category>
+        <price>320.00</price>
+        <stock>38</stock>
+        <manufacturer>Сапковський</manufacturer>
+    </product>
+    <product id="P025">
+        <name>Миша ігрова</name>
+        <category>Електроніка</category>
+        <price>1200.00</price>
+        <stock>50</stock>
+        <manufacturer>Logitech</manufacturer>
+    </product>
+    <product id="P026">
+        <name>Тапочки</name>
+        <category>Взуття</category>
+        <price>350.00</price>
+        <stock>60</stock>
+        <manufacturer>HomeWear</manufacturer>
+    </product>
+    <product id="P027">
+        <name>Спортивний костюм</name>
+        <category>Одяг</category>
+        <price>1450.00</price>
+        <stock>25</stock>
+        <manufacturer>Adidas</manufacturer>
+    </product>
+    <product id="P028">
+        <name>Сапоги</name>
+        <category>Взуття</category>
+        <price>2200.00</price>
+        <stock>25</stock>
+        <manufacturer>Timberland</manufacturer>
+    </product>
+    <product id="P029">
+        <name>Монітор 24"</name>
+        <category>Електроніка</category>
+        <price>5899.00</price>
+        <stock>18</stock>
+        <manufacturer>ASUS</manufacturer>
+    </product>
+    <product id="P030">
+        <name>Капелюх літній</name>
+        <category>Одяг</category>
+        <price>350.00</price>
+        <stock>70</stock>
+        <manufacturer>New Era</manufacturer>
+    </product>
+</catalog>
