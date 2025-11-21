@@ -15,8 +15,7 @@ def print_products(products=None):
     # виведення товарів
     print(f"\nЗнайдено {len(products)} товарів:")
     for product in products:
-        print(
-            f"  ID: {product['id']}, {product['name']} - {product['price']} грн категорія: {product['category']}, кількість: {product['stock']}, виробник: {product['manufacturer']}")
+        print(f"  ID: {product['id']}, {product['name']} - {product['price']} грн категорія: {product['category']}, кількість: {product['stock']}, виробник: {product['manufacturer']}")
 
     # виведення статистики
     statistics(products)
@@ -104,14 +103,15 @@ def statistics(products):
 # функція для збереження результатів у файл csv
 def save(products):
     try:
-        with open("results.csv", 'w', newline='', encoding='utf-8') as file:
+        with open("results.csv", 'w', newline='', encoding='windows-1251') as file:
             writer = csv.DictWriter(file, fieldnames=['id', 'name', 'category', 'price', 'stock', 'manufacturer'])
             writer.writeheader()
             writer.writerows(products)
         print("Результати збережено у results.csv")
         return True
-    except:
+    except Exception as e:
         print("Помилка збереження у файл")
+        print(e)
         return False
 
 
